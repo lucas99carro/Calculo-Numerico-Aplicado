@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="450" font-family="sans-serif" font-size="12">
+<rect width="700" height="450" fill="white"/>
+<text x="350" y="22" text-anchor="middle" font-size="15">Perfis de temperatura</text>
+<rect x="70" y="40" width="610" height="355" fill="none" stroke="black"/>
+<line x1="70.00" y1="40" x2="70.00" y2="395" stroke="#dddddd"/>
+<text x="70.00" y="411" text-anchor="middle">0.0075</text>
+<line x1="192.00" y1="40" x2="192.00" y2="395" stroke="#dddddd"/>
+<text x="192.00" y="411" text-anchor="middle">0.0645</text>
+<line x1="314.00" y1="40" x2="314.00" y2="395" stroke="#dddddd"/>
+<text x="314.00" y="411" text-anchor="middle">0.1215</text>
+<line x1="436.00" y1="40" x2="436.00" y2="395" stroke="#dddddd"/>
+<text x="436.00" y="411" text-anchor="middle">0.1785</text>
+<line x1="558.00" y1="40" x2="558.00" y2="395" stroke="#dddddd"/>
+<text x="558.00" y="411" text-anchor="middle">0.2355</text>
+<line x1="680.00" y1="40" x2="680.00" y2="395" stroke="#dddddd"/>
+<text x="680.00" y="411" text-anchor="middle">0.2925</text>
+<line x1="70" y1="395.00" x2="680" y2="395.00" stroke="#dddddd"/>
+<text x="64" y="399.00" text-anchor="end">21.6</text>
+<line x1="70" y1="324.00" x2="680" y2="324.00" stroke="#dddddd"/>
+<text x="64" y="328.00" text-anchor="end">34.7</text>
+<line x1="70" y1="253.00" x2="680" y2="253.00" stroke="#dddddd"/>
+<text x="64" y="257.00" text-anchor="end">47.8</text>
+<line x1="70" y1="182.00" x2="680" y2="182.00" stroke="#dddddd"/>
+<text x="64" y="186.00" text-anchor="end">60.9</text>
+<line x1="70" y1="111.00" x2="680" y2="111.00" stroke="#dddddd"/>
+<text x="64" y="115.00" text-anchor="end">74</text>
+<line x1="70" y1="40.00" x2="680" y2="40.00" stroke="#dddddd"/>
+<text x="64" y="44.00" text-anchor="end">87</text>
+<text x="375" y="438" text-anchor="middle">x [m]</text>
+<text transform="translate(16,217.5) rotate(-90)" text-anchor="middle">T [C]</text>
+<polyline fill="none" stroke="#000000" stroke-width="1.8" stroke-dasharray="6,4" points="70.00,375.47 102.11,373.07 134.21,366.95 166.32,353.41 198.42,327.48 230.53,284.81 262.63,225.24 294.74,156.36 326.84,93.80 358.95,56.14 391.05,56.14 423.16,93.80 455.26,156.36 487.37,225.24 519.47,284.81 551.58,327.48 583.68,353.41 615.79,366.95 647.89,373.07 680.00,375.47 "/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="1.8" points="70.00,376.13 102.11,373.73 134.21,367.14 166.32,352.57 198.42,325.24 230.53,281.55 262.63,222.43 294.74,155.94 326.84,96.84 358.95,61.75 391.05,61.75 423.16,96.84 455.26,155.94 487.37,222.43 519.47,281.55 551.58,325.24 583.68,352.57 615.79,367.14 647.89,373.73 680.00,376.13 "/>
+<polyline fill="none" stroke="#d62728" stroke-width="1.8" points="70.00,378.86 102.11,372.22 134.21,358.02 166.32,334.94 198.42,302.14 230.53,260.43 262.63,213.28 294.74,166.93 326.84,129.41 358.95,108.32 391.05,108.32 423.16,129.41 455.26,166.93 487.37,213.28 519.47,260.43 551.58,302.14 583.68,334.94 615.79,358.02 647.89,372.22 680.00,378.86 "/>
+<polyline fill="none" stroke="#2ca02c" stroke-width="1.8" points="70.00,332.33 102.11,327.22 134.21,317.24 166.32,302.89 198.42,285.07 230.53,265.17 262.63,245.06 294.74,226.99 326.84,213.27 358.95,205.85 391.05,205.85 423.16,213.27 455.26,226.99 487.37,245.06 519.47,265.17 551.58,285.07 583.68,302.89 615.79,317.24 647.89,327.22 680.00,332.33 "/>
+<line x1="530" y1="54" x2="555" y2="54" stroke="#000000" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="562" y="58">Td</text>
+<line x1="530" y1="70" x2="555" y2="70" stroke="#1f77b4" stroke-width="2"/>
+<text x="562" y="74">T (l = 0.001)</text>
+<line x1="530" y1="86" x2="555" y2="86" stroke="#d62728" stroke-width="2"/>
+<text x="562" y="90">T (l = 0.02)</text>
+<line x1="530" y1="102" x2="555" y2="102" stroke="#2ca02c" stroke-width="2"/>
+<text x="562" y="106">T (l = 0.2)</text>
+</svg>

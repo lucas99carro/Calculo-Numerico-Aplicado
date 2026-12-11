@@ -1,0 +1,38 @@
+Polinomio com raizes que eu ja sei quais sao 
+polinomio gerado: 24.00 -46.00 -36.00 61.50 13.50 -16.50 -1.50 1.00 
+raizes que o programa achou:
+  x = -3.000000
+  x = -2.000000
+  x = -1.000000
+  x = 0.500000
+  x = 1.000000
+  x = 2.000000
+  x = 4.000000
+
+Mudando o chute inicial (r0, s0) 
+chute (0.00, 0.00) -> 10 iteracoes, convergiu = sim
+chute (0.50, 0.50) -> 10 iteracoes, convergiu = sim
+chute (1.00, 1.00) -> 9 iteracoes, convergiu = sim
+chute (-1.00, 2.00) -> 1 iteracoes, convergiu = sim
+chute (5.00, -5.00) -> 59 iteracoes, convergiu = sim
+chute (10.00, 10.00) -> 18 iteracoes, convergiu = sim
+
+Aplicando no sistema massa-mola-amortecedor (APC2) 
+polinomio caracteristico: 110000.00 3400.00 1126.00 17.00 2.00 
+autovalores encontrados:
+  x = -3.234745 +20.197814i
+  x = -3.234745 -20.197814i
+  x = -1.015255 +11.420053i
+  x = -1.015255 -11.420053i
+
+como a parte real de todo mundo deu negativa, o sistema eh
+estavel (as oscilacoes vao diminuindo com o tempo, por causa
+do amortecimento)
+
+Gerando o fractal de Bairstow (em .csv) 
+fractal (dados) salvo em: fractal_x5_menos_1.csv
+fractal (dados) salvo em: fractal_sistema_2gdl.csv
+
+Gerando a imagem do fractal de Bairstow em bmp
+fractal (imagem .bmp) salvo em: fractal_x5_menos_1.bmp  (122514 de 360000 pontos divergiram)
+fractal (imagem .bmp) salvo em: fractal_sistema_2gdl.bmp  (1 de 360000 pontos divergiram)
