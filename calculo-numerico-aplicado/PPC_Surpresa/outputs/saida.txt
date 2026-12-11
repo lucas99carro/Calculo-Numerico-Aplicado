@@ -1,0 +1,37 @@
+=== n = 5 ===
+Convergiu: sim
+Iteracoes: 56
+Erro final: 8.493e-07
+Residuo maximo: 1.699e-06
+Temperatura do no central T(4,4) = 40.0000 C
+Matriz salva em temperaturas_n5.dat
+
+=== n = 10 ===
+Convergiu: sim
+Iteracoes: 178
+Erro final: 9.696e-07
+Residuo maximo: 1.861e-06
+Temperatura do no central T(6,6) = 42.9999 C
+Matriz salva em temperaturas_n10.dat
+
+=== n = 20 ===
+Convergiu: sim
+Iteracoes: 598
+Erro final: 9.786e-07
+Residuo maximo: 1.935e-06
+Temperatura do no central T(11,11) = 41.5845 C
+Matriz salva em temperaturas_n20.dat
+
+Um n qualquer: === n = 100 ===
+Convergiu: sim
+Iteracoes: 10676
+Erro final: 9.998e-07
+Residuo maximo: 1.999e-06
+Temperatura do no central T(51,51) = 40.3295 C
+Matriz salva em temperaturas_n100.dat
+
+Comparacao do numero de iteracoes:
+n = 5 : 56
+n = 10 : 178
+n = 20 : 598
+n = 100 : 10676
